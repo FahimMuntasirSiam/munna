@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 
-export default function ProgressBar() {
+export default function ProgressBar({ color = 'linear-gradient(90deg, #c9a98a, #e8c9a0)' }) {
   const [width, setWidth] = useState(0);
 
   useEffect(() => {
@@ -26,8 +26,10 @@ export default function ProgressBar() {
       className="fixed top-0 left-0 h-[3px] z-[9999] transition-[width] duration-100 ease-out"
       style={{ 
         width: `${width}%`,
-        background: 'linear-gradient(90deg, #00e5ff, #6366f1)'
+        background: color
       }}
     />
   );
 }
+
+
