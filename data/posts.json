@@ -1,0 +1,20 @@
+[
+  {
+    "title": "The Art of Writing for the Web",
+    "slug": "art-of-writing-web",
+    "content": "<h1>The Art of Writing for the Web</h1><p>Writing for the web is completely different from writing for print. People don't read online; they skim. This means your content needs to be highly scannable, engaging, and to the point.</p><h2>Use Short Paragraphs</h2><p>Break up your text into small, digestible chunks. Massive blocks of text are intimidating and will drive readers away.</p><blockquote>\"Content is king, but structure is its kingdom.\"</blockquote><p>Always remember to keep your audience in mind and deliver value in every sentence.</p>",
+    "date": "2026-04-30T10:00:00.000Z"
+  },
+  {
+    "title": "Why Minimalist Design is Taking Over",
+    "slug": "minimalist-design-trend",
+    "content": "<h1>Why Minimalist Design is Taking Over</h1><p>Have you noticed how websites are becoming cleaner, darker, and more focused? That's the power of minimalist design.</p><p>By stripping away unnecessary elements, we allow the content itself to shine. Minimalist design isn't just about empty space; it's about intentional space.</p><ul><li>Faster load times</li><li>Better user focus</li><li>Higher conversion rates</li></ul><p>As we move towards more complex digital experiences, simple interfaces provide a breath of fresh air.</p>",
+    "date": "2026-04-28T14:30:00.000Z"
+  },
+  {
+    "title": "My Journey into Tech and Content Creation",
+    "slug": "my-tech-journey",
+    "content": "<h1>My Journey into Tech and Content Creation</h1><p>It all started with a simple blog. I never knew that stringing words together would eventually lead me into the fascinating world of web development and design.</p><p>Today, I balance my time between writing compelling copy and building the digital platforms that host them.</p><p>Here is a quick code snippet that changed how I view web components:</p><pre><code>const Developer = ({ passion }) => {\n  return passion > 100 ? \"Success\" : \"Keep learning\";\n};</code></pre><p>Never stop learning, and never stop creating.</p>",
+    "date": "2026-04-25T09:15:00.000Z"
+  }
+]
