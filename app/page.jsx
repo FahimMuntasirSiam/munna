@@ -70,11 +70,11 @@ export default function Home() {
               return (
                 <div key={post.slug}>
                   {/* Post Item */}
-                  <article className="flex flex-col sm:flex-row gap-5 sm:gap-8 group">
+                  <article className="flex flex-col sm:flex-row items-center gap-8 group">
                     {/* Thumbnail */}
                     <Link 
                       href={`/blog/${post.slug}`}
-                      className="w-full sm:w-[160px] h-[200px] sm:h-[120px] flex-shrink-0 rounded-[4px] overflow-hidden shadow-sm transition-transform duration-300 group-hover:scale-[1.03]"
+                      className="w-full sm:w-[320px] h-[320px] flex-shrink-0 overflow-hidden shadow-sm transition-transform duration-300 group-hover:scale-[1.03]"
                       style={{ background: bgGradient }}
                     >
                       <div className="w-full h-full flex items-center justify-center text-3xl opacity-20">
@@ -83,8 +83,8 @@ export default function Home() {
                     </Link>
 
                     {/* Content */}
-                    <div className="flex flex-col flex-grow">
-                      <time className="font-[family-name:var(--font-lato)] text-[0.72rem] text-[#999] tracking-[0.08em] italic mb-1">
+                    <div className="flex flex-col flex-grow items-center text-center px-4">
+                      <time className="font-[family-name:var(--font-lato)] text-[0.72rem] text-[#999] tracking-[0.08em] italic mb-3">
                         {new Date(post.date).toLocaleDateString('en-US', {
                           weekday: 'long',
                           month: 'long',
@@ -94,19 +94,19 @@ export default function Home() {
                       </time>
                       
                       <Link href={`/blog/${post.slug}`}>
-                        <h3 className="font-[family-name:var(--font-playfair)] text-[1.35rem] font-bold text-[#1a1a1a] leading-[1.35] mb-2 hover:text-[#c9a98a] transition-colors cursor-pointer">
+                        <h3 className="font-[family-name:var(--font-playfair)] text-[1.6rem] font-bold text-[#1a1a1a] leading-[1.35] mb-4 hover:text-[#c9a98a] transition-colors cursor-pointer max-w-[400px]">
                           {post.title}
                         </h3>
                       </Link>
 
-                      <p className="font-[family-name:var(--font-lato)] text-[0.88rem] text-[#777] leading-[1.7] line-clamp-3 mb-4">
+                      <p className="font-[family-name:var(--font-lato)] text-[0.88rem] text-[#777] leading-[1.7] line-clamp-3 mb-6 max-w-[360px]">
                         {post.content.replace(/<[^>]*>?/gm, '').substring(0, 160)}...
                       </p>
 
                       <div>
                         <Link 
                           href={`/blog/${post.slug}`}
-                          className="inline-block bg-[#c9a98a] hover:bg-[#b8957a] text-white text-[0.65rem] font-bold tracking-[0.15em] uppercase px-[20px] py-[7px] rounded-[2px] transition-colors"
+                          className="inline-block bg-[#e8d5c4] hover:bg-[#d4b89a] text-[#1a1a1a] text-[0.65rem] font-bold tracking-[0.15em] uppercase px-[24px] py-[10px] rounded-[2px] transition-colors"
                         >
                           READ MORE
                         </Link>
@@ -130,18 +130,18 @@ export default function Home() {
                           Subscribe to our mailing list and receive latest updates
                         </p>
                         
-                        <div className="flex flex-col sm:flex-row gap-0 max-w-[600px] mx-auto overflow-hidden">
+                        <div className="flex flex-col sm:flex-row gap-4 max-w-[700px] mx-auto overflow-hidden px-4">
                           <input 
                             type="text" 
                             placeholder="YOUR NAME" 
-                            className="flex-1 h-[42px] bg-white border border-[#d4b89a] px-4 font-[family-name:var(--font-lato)] text-[0.78rem] tracking-[0.1em] text-[#555] outline-none"
+                            className="flex-1 h-[42px] bg-transparent border border-[#d4b89a] px-4 font-[family-name:var(--font-lato)] text-[0.78rem] tracking-[0.1em] text-[#555] outline-none placeholder:text-[#888]"
                           />
                           <input 
                             type="email" 
                             placeholder="EMAIL ADDRESS" 
-                            className="flex-1 h-[42px] bg-white border-y sm:border-y-1 sm:border-x-0 border-[#d4b89a] px-4 font-[family-name:var(--font-lato)] text-[0.78rem] tracking-[0.1em] text-[#555] outline-none"
+                            className="flex-1 h-[42px] bg-transparent border border-[#d4b89a] px-4 font-[family-name:var(--font-lato)] text-[0.78rem] tracking-[0.1em] text-[#555] outline-none placeholder:text-[#888]"
                           />
-                          <button className="h-[42px] bg-[#c9a98a] hover:bg-[#b8957a] text-white font-bold text-[0.75rem] tracking-[0.15em] px-[28px] transition-colors">
+                          <button className="h-[42px] bg-transparent border border-[#d4b89a] hover:bg-[#d4b89a] hover:text-white text-[#1a1a1a] font-bold text-[0.75rem] tracking-[0.15em] px-[32px] transition-colors">
                             SUBMIT
                           </button>
                         </div>

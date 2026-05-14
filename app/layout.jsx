@@ -34,6 +34,11 @@ export default function RootLayout({ children }) {
 
         {/* Footer */}
         <footer className="mt-auto">
+          <div className="max-w-[1200px] mx-auto px-6 flex justify-end mb-4">
+            <Link href="/blog" className="font-[family-name:var(--font-playfair)] text-[#a8a8a8] text-[0.9rem] italic hover:text-[#c9a98a] transition-colors">
+              Previous Posts &gt;
+            </Link>
+          </div>
           {/* Photo Grid Row */}
           <div className="flex w-full overflow-hidden">
             {[
